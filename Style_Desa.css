@@ -1,0 +1,33 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    grid-template-rows: 150px auto 100px; 
+    height: 100vh;
+}
+
+.Head{
+    background-color: aquamarine;
+    grid-column-start: 1;
+    grid-column-end: 3;
+}
+
+.Body{
+    background-color: blueviolet;
+}
+
+.Aside{
+    background-color: chartreuse;
+    grid-column-start: 2;
+    grid-column-end: 3;
+    grid-row-start: 2;
+    grid-row-end: 4;
+}
+
+.Footer{
+    background-color: blue;
+}

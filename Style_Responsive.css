@@ -1,0 +1,77 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.Encabezado{
+    width: 100%;
+    height: 120px;
+    background-color: aqua;
+}
+
+main{
+    display: flex;
+}
+
+.Contenido_Main{
+    width: 60%;
+    height: 600px;
+    background-color: blue;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.Contenido_Main .Articulo{
+    width: 90%;
+    height: 200px;
+    background-color: brown;
+}
+
+.Aside{
+    width: 40%;
+    height: 500px;
+    background-color: chocolate;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.Aside .Contenido_Aside{
+    width: 70%;
+    height: 70%;
+    background-color: lightsalmon;
+}
+
+footer{
+    width: 100%;
+    height: 200px;
+    background-color: black;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+footer .Contenido_Footer{
+    width:25%;
+    height: 140px;
+    background-color: aquamarine;
+}
+
+@media screen and(min-width: 426px) and (max-width: 790px){
+    main{
+        flex-wrap: wrap;
+    }
+    .Contenido_Main{
+        width: 100%;
+    }
+    .Aside{
+        width: 100%;
+    }
+    footer{
+        height: 600px;
+        flex-wrap: wrap;
+    }
+    footer .Contenido_Footer {
+        width: 100%;
+    }
+}

@@ -1,0 +1,28 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+div{
+    width: 200px;
+    height: 200px;
+    background: aqua;
+    padding: 50px;
+    margin: 20px;
+    text-align: center;
+    font-size: 50px;
+    font-family:sans-serif;
+    border-radius: 10px;
+    display: inline-block;
+}
+.Uno, .Dos, .Tres{
+    border-radius: 5%;
+    border: red solid 3px;
+}
+
+.Uno{
+    position: relative;
+    top: 100px;
+    right: 200px;
+}
+
